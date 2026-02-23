@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIGHT CRM - Dashboard</title>
+    <!-- Font Awesome: removed SRI attributes (integrity mismatch was blocking the file) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+    <!-- Inline SVG favicon to avoid 404 for /favicon.ico in dev -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%230a84ff'/%3E%3Ctext x='50%25' y='55%25' font-size='9' text-anchor='middle' fill='white' font-family='Arial' dy='.3em'%3EL%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/common-styles.css">
+    <link rel="stylesheet" href="../css/manager-page.css">
+    <link rel="stylesheet" href="../css/components/sidebar.css">
+    <link rel="stylesheet" href="../css/components/topbar.css">
+</head>
+<body>
+    
+    <div data-include="components/sidebar.html"></div>
+
+    <div class="main-content" id="mainContent">
+        <div data-include="components/appbar.html"></div>
+        
+        <div class="controls-bar">
+            <input type="search" id="productSearch" class="search-input" placeholder="Search products by name or SKU...">
+        </div>
+
+        <section class="products-section">
+            <h2>Product Inventory</h2>
+            <div class="product-list" id="productList">
+                </div>
+        </section>
+    </div>
+
+    <script type="module" src="../js/manager.js"></script>
+</body>
+</html>

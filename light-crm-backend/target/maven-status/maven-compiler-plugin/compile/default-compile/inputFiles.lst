@@ -1,0 +1,11 @@
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/DataInitializer.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/LightCrmApplication.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/config/JwtAuthFilter.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/config/SecurityConfig.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/controller/AuthController.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/controller/UserController.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/model/Role.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/model/User.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/repository/UserRepository.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/security/JwtUtil.java
+/Users/mackbook/Projects/LightCrm/light-crm-backend/src/main/java/com/lightcrm/service/UserService.java

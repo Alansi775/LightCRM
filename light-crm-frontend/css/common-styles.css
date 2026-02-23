@@ -1,0 +1,49 @@
+/* LIGHT CRM - Global Design Variables and Base Styles */
+
+:root {
+    /* Brand Colors (Elegant iOS/Apple Style) */
+    --elegant-blue: #007aff;           /* Primary Accent Blue */
+    --brand-blue: var(--elegant-blue);
+    --brand-gray: #9ca3af;             /* Secondary Accent Gray */
+    --dark-text: #1f2937;              /* Primary Dark Text */
+    --light-text: #4b5563;             /* Secondary Gray Text */
+    
+    /* UI Colors */
+    --background-color: #f6f8fb;        /* Soft Page Background */
+    --surface-color: #ffffff;           /* Pure White Surface/Card Background */
+    --sidebar-color: var(--surface-color); /* Light Sidebar Background */
+    --sidebar-border: #e5e7eb;          /* Light Border for Separation */
+    --sidebar-text-color: var(--dark-text); 
+    --success-color: #10b981;           /* Green for success actions */
+    --error-color: #ef4444;             /* Red for errors/Log Out */
+    --input-border: #e5e7eb;            /* Light border for input fields */
+
+    /* Shadows */
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --shadow-deep: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+    /* Transitions */
+    --transition-fast: 0.2s ease-in-out;
+    --transition-slow: 0.4s ease-in-out;
+}
+
+/* Base Reset and Font Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* Elegant modern font with lighter weight */
+    font-family: 'Inter', 'Segoe UI', 'Tahoma', sans-serif; 
+    font-weight: 400; /* Default weight is light */
+    transition: color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--dark-text);
+}
+
+/* Explicit Bold for Headers and Action Elements */
+h1, h2, h3, .app-title, .login-btn, .btn {
+    font-weight: 600; 
+}

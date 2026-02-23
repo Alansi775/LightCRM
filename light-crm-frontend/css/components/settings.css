@@ -1,0 +1,22 @@
+.settings-section { padding: 12px 32px 28px 32px; }
+.settings-section h2 { margin-top: 6px; margin-bottom: 14px; }
+/* Make settings page typography non-bold (template-only) */
+.settings-section, .settings-section h2, .settings-section h3,
+.settings-card, .settings-card label, .settings-card .lang-options label,
+.settings-card .muted, .settings-card .save-status, .settings-card .btn {
+	font-weight: 400 !important;
+}
+.settings-card { background: var(--surface-color); border-radius: 12px; padding: 18px; box-shadow: var(--shadow-soft); max-width: 980px; }
+.profile-area { display:flex; gap:18px; align-items:center; margin-bottom:12px; }
+.avatar { width:84px; height:84px; border-radius:999px; background:linear-gradient(180deg,#eef2ff,#ffffff); display:flex; align-items:center; justify-content:center; color:var(--brand-blue); font-weight:700; font-size:28px; border:1px solid #f0f0f0 }
+.profile-info label { display:block; margin-top:8px; color:var(--dark-text); font-weight:400 }
+.profile-info input, .profile-info select { width:320px; padding:10px 12px; margin-top:6px; border-radius:8px; border:1px solid var(--input-border); background:var(--surface-color) }
+.language-area { margin-top:8px; padding-top:12px; border-top:1px solid #f3f4f6 }
+.lang-options { display:flex; gap:18px; margin-top:10px }
+.lang-options label { display:inline-flex; gap:8px; align-items:center; font-weight:400 }
+.settings-actions { margin-top:14px; display:flex; gap:12px; align-items:center }
+.save-status { color:var(--brand-gray); font-size:14px }
+.btn { background:var(--brand-blue); color:white; padding:10px 16px; border-radius:12px; border:none; font-weight:600 }
+.btn:active { transform:translateY(1px) }
+.muted { color:var(--brand-gray); font-size:13px }
+@media (max-width:900px){ .profile-info input, .profile-info select{ width:100% } .settings-card{ padding:16px }}

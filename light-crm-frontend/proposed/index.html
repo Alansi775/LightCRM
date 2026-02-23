@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LightCrm — Manager (Proposed)</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components/appbar.css">
+  <link rel="stylesheet" href="css/components/sidebar.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+</head>
+<body>
+  <!-- placeholders (fragments will be injected here in static preview) -->
+  <div data-include="components/appbar.html"></div>
+
+  <div class="page-grid">
+    <aside class="sidebar" data-include="components/sidebar.html"></aside>
+
+    <main class="content">
+      <h1>Manager Dashboard</h1>
+      <p>This is a scaffolded page using small HTML fragments for each UI part. Prefer server-side includes in production.</p>
+
+      <!-- Example content cards -->
+      <section class="cards">
+        <article class="card">Employee list goes here</article>
+        <article class="card">Quick reports</article>
+      </section>
+    </main>
+  </div>
+
+  <div data-include="components/footer.html"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

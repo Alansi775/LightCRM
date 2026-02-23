@@ -1,0 +1,20 @@
+/* Product cards and placeholder styles */
+.product-list { display:flex; gap:20px; flex-wrap:wrap; margin-top:12px }
+.product-card { width: 300px; background: var(--surface-color); border-radius:12px; box-shadow: var(--shadow-soft); overflow:hidden }
+.product-images { height:160px; background:#efefef; display:flex; align-items:center; justify-content:center }
+.product-images img { width:100%; height:100%; object-fit:cover; display:block }
+.product-images.no-image { background: linear-gradient(180deg,#f3f4f6,#ffffff); color:var(--brand-gray); position:relative }
+.product-images.no-image svg{ width:72px; height:72px; opacity:0.9 }
+.product-info { padding:14px }
+.product-info h3 { margin:0 0 6px 0 }
+
+/* subtle placeholder text under icon when desired */
+.product-images.no-image::after{
+    content: "No image";
+    position:absolute;
+    bottom:10px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:12px;
+    color:var(--brand-gray);
+}

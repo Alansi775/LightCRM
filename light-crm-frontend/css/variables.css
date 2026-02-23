@@ -1,0 +1,15 @@
+/* CSS variables (colors, spacing, fonts) */
+:root{
+  --bg: #f6f8fa;
+  --surface: #ffffff;
+  --muted: #6b7280;
+  --accent: #0b5fff;
+  --sidebar-width: 260px;
+  --gap: 16px;
+  --radius: 8px;
+  --max-width: 1200px;
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+body{font-family:var(--font-sans);margin:0;background:var(--bg);color:#111}

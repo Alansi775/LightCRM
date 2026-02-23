@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIGHT CRM - Login</title>
+    <link rel="stylesheet" href="../css/common-styles.css"> <link rel="stylesheet" href="../css/login-page.css">
+</head>
+<body>
+    <div class="login-container" id="loginBox">
+        <h1 class="app-title">
+            <span class="title-light">LIGHT</span>
+            <span class="title-crm">CRM</span>
+            <span class="shimmer-effect"></span>
+        </h1>
+        
+        <p class="error-message" id="errorMessage">Invalid Credentials. Please check username and password.</p>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required placeholder="admin@lightcrm.com">
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" name="password" required placeholder="••••••••">
+                    <span class="toggle-password" id="togglePassword"></span> 
+                </div>
+            </div>
+            
+            <button type="submit" class="login-btn">Secure Log In</button>
+        </form>
+    </div>
+
+    <script src="../js/login-page.js"></script>
+</body>
+</html>
